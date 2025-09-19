@@ -20,3 +20,4 @@
 * Tworzona na podstawie wyników obliczeń algorytmu SPF.
 * Używana do faktycznego przesyłania pakietów IP.
 * Może zawierać trasy z różnych źródeł (OSPF, statyczne, RIP, itd.), ale OSPF ma swój własny typ wpisów.
+<img width="488" height="141" alt="obraz" src="https://github.com/user-attachments/assets/475b2f6a-e26e-4211-800f-2156ac1f7739" />
