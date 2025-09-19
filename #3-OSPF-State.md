@@ -8,7 +8,7 @@
 7. Full 
 
 
-**Down **– Router wysyła pakiety Hello na multicastowy adres 224.0.0.5 (AllSPFRouters), informując o swojej obecności w sieci. Pola adresów DR i BDR w danym obszarze zawierają wartość 0.0.0.0.
+**Down** – Router wysyła pakiety Hello na multicastowy adres 224.0.0.5 (AllSPFRouters), informując o swojej obecności w sieci. Pola adresów DR i BDR w danym obszarze zawierają wartość 0.0.0.0.
 
 **Init** – Router oczekuje na odpowiedź od innych routerów pracujących w tym samym obszarze. Okres oczekiwania zazwyczaj wynosi czterokrotność timera pakietu Hello (na routerach Cisco jest to 10 sekund). Z odebranych pakietów router dowiaduje się o adresach DR i BDR. Jeśli nie otrzyma takiej informacji, rozpoczyna proces wyboru nowego DR i BDR. Router z najwyższym ID zostaje wybrany na DR. Zwycięzca elekcji dodaje nowy router do swojej tablicy topologii oraz wysyła swoje ID wraz z listą wszystkich znanych sąsiadów.
 
