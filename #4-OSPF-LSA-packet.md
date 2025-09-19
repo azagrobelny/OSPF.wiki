@@ -3,8 +3,12 @@
 
 
 
-### Router-link (LSA typ 1) – zawiera informacje o wszystkich połączeniach routera oraz listę wszystkich sąsiadów. Ten rodzaj LSA jest rozsyłany tylko w obrębie obszaru i jest wysyłany przez każdego routera uczestniczącego w procesie OSPF.
-### Network-link (LSA typ 2) – Wysyłany przez router DR, zawiera listę wszystkich routerów w danym obszarze, dla których działa jako DR i z którymi nawiązał sąsiedztwo. Ten rodzaj LSA jest rozsyłany tylko w obrębie obszaru.
+### Router-link (LSA typ 1)
+zawiera informacje o wszystkich połączeniach routera oraz listę wszystkich sąsiadów. Ten rodzaj LSA jest rozsyłany tylko w obrębie obszaru i jest wysyłany przez każdego routera uczestniczącego w procesie OSPF.
+
+### Network-link (LSA typ 2)
+Wysyłany przez router DR, zawiera listę wszystkich routerów w danym obszarze, dla których działa jako DR i z którymi nawiązał sąsiedztwo. Ten rodzaj LSA jest rozsyłany tylko w obrębie obszaru.
+
 ### Summary link (LSA typ 3) – przekazywane między obszarami, podsumowują informacje o sieciach w danym obszarze. Są tworzone przez ABR.
 ### ASBR Summary (LSA typ 4) – przekazywane między obszarami, zawierają informacje o lokalizacji ASBR. W pakiecie LSA 4 znajdują się informacje o ABR, który wysłał pakiet, oraz o ASBR, do którego można dotrzeć dzięki niemu.
 ### External link (LSA typ 5) – zawiera informacje o sieciach redystrybuowanych z innych protokołów lub innych instancji OSPF. Rozsyłane są przez ASBR. Wyróżniamy 2 podtypy:
