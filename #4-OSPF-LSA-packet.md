@@ -1,5 +1,5 @@
-###
-LSA (Link-State Advertisement) w protokole OSPF to pakiety zawierające informacje o topologii sieci, takie jak interfejsy routera, sąsiedzi i połączenia sieciowe, które są rozsyłane przez routery w tym samym obszarze OSPF
+### LSA (Link-State Advertisement) 
+W protokole OSPF to pakiety zawierające informacje o topologii sieci, takie jak interfejsy routera, sąsiedzi i połączenia sieciowe, które są rozsyłane przez routery w tym samym obszarze OSPF
 
 
 ### Router-link (LSA typ 1)
