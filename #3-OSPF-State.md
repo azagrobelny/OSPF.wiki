@@ -1,12 +1,11 @@
 ### Stany sąsiedztwa
-
-1. Down 
-2. Init
-3. Two-way
-4. Exstart
-5. Exchange
-6. Loading
-7. Full 
+1.Down 
+2.Init
+3.Two-way
+4.Exstart
+5.Exchange
+6.Loading
+7.Full 
 
 1. Down – Router wysyła pakiety Hello na multicastowy adres 224.0.0.5 (AllSPFRouters), informując o swojej obecności w sieci. Pola adresów DR i BDR w danym obszarze zawierają wartość 0.0.0.0.
 
