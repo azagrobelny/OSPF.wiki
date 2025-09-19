@@ -6,7 +6,7 @@ Rodzaje obszarów w OSPF
 * Not So Stubby Area (NSSA)
 
 
-Backbone Area  – nazywany również obszarem 0. Wszystkie obszary muszą przylegać bezpośrednio do tego obszaru lub poprzez wirtualne łącze. W nim rozsyłane są wszystkie rodzaje pakietów LSA, a pakiet typu 7 LSA jest konwertowany na typ 5 LSA.
+**Backbone Area ** – nazywany również obszarem 0. Wszystkie obszary muszą przylegać bezpośrednio do tego obszaru lub poprzez wirtualne łącze. W nim rozsyłane są wszystkie rodzaje pakietów LSA, a pakiet typu 7 LSA jest konwertowany na typ 5 LSA.
 
 Standard Area – obszar dołączony do obszaru 0. Każdy router posiada pełną wiedzę o topologii obszaru, do którego należy, oraz bazę topologii.
 
