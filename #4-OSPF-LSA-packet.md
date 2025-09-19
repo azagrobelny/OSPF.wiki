@@ -1,8 +1,3 @@
-### Rodzaje pakietów LSA
-
-
-
-
 ### Router-link (LSA typ 1)
 zawiera informacje o wszystkich połączeniach routera oraz listę wszystkich sąsiadów. Ten rodzaj LSA jest rozsyłany tylko w obrębie obszaru i jest wysyłany przez każdego routera uczestniczącego w procesie OSPF.
 
