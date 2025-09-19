@@ -17,8 +17,8 @@ przekazywane między obszarami, zawierają informacje o lokalizacji ASBR. W paki
 
 ### External link (LSA typ 5) 
 zawiera informacje o sieciach redystrybuowanych z innych protokołów lub innych instancji OSPF. Rozsyłane są przez ASBR. Wyróżniamy 2 podtypy:
-Typ 1 – metryka jest sumą kosztu dojścia po OSPF oraz metryki zewnętrznego protokołu;
-Typ 2 – metryka obejmuje jedynie koszt zewnętrznego protokołu;
+* Typ 1 – metryka jest sumą kosztu dojścia po OSPF oraz metryki zewnętrznego protokołu;
+* Typ 2 – metryka obejmuje jedynie koszt zewnętrznego protokołu;
 
 ### Multicast LSA (LSA typ 6)
 nieobsługiwane i nieużywane
